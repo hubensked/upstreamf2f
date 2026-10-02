@@ -1,11 +1,11 @@
-# 色ルーペ AviUtl プラグイン
+# fantasti
 
 色ピッカー付き拡大鏡プラグインです．他にも拡大画面のまま拡張編集のオブジェクトをつかんでドラッグ移動できたりもします．
 
-[ダウンロードはこちら．](https://github.com/sigma-axis/aviutl_color_loupe/releases) [紹介動画．](https://www.nicovideo.jp/watch/sm43213687)
+[ダウンロードはこちら．](https://github.com/sigma-axis/fantasti/releases) [紹介動画．](https://www.nicovideo.jp/watch/sm43213687)
 
-![色や座標を表示してくれます．](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/d2c57a35-ab0d-438b-8181-4fa3093f2128)
-![ダークモードっぽい色合いにもできます．](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/ee36c902-3544-4cc0-9a62-5766dd3592e5)
+![色や座標を表示してくれます．](https://github.com/sigma-axis/fantasti/assets/132639613/d2c57a35-ab0d-438b-8181-4fa3093f2128)
+![ダークモードっぽい色合いにもできます．](https://github.com/sigma-axis/fantasti/assets/132639613/ee36c902-3544-4cc0-9a62-5766dd3592e5)
 
 ## 動作要件
 
@@ -54,7 +54,7 @@
   - 初期状態だとカラーコードは `#RRGGBB`の形式で座標は左上を原点とした値ですが，[設定](#ドラッグ操作の設定)で変更できます．
   - Shift+ドラッグで上下左右の軸に沿って移動できます．
 
-  ![色・座標の情報表示](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/d2c57a35-ab0d-438b-8181-4fa3093f2128)
+  ![色・座標の情報表示](https://github.com/sigma-axis/fantasti/assets/132639613/d2c57a35-ab0d-438b-8181-4fa3093f2128)
 
 - **Ctrl+左クリックドラッグ**
 
@@ -76,7 +76,7 @@
 
   - 各種コマンド実行や設定ができます．
 
-  ![設定メニュー](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/ca96e1a6-c5aa-40ff-aa10-f5146c589869)
+  ![設定メニュー](https://github.com/sigma-axis/fantasti/assets/132639613/ca96e1a6-c5aa-40ff-aa10-f5146c589869)
 
 - **左ダブルクリック**
 
@@ -103,7 +103,7 @@
 
 - 拡大率変更など一部操作をすると通知メッセージが表示されます．通知項目や表示位置，表示時間は[設定](#通知メッセージの設定)で変更できます．
 
-  ![拡大率変更通知．](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/80176dc8-7a0b-423c-80ff-5f01e68031dc) ![カラーコードのコピーの通知．](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/ff33c524-a485-4f19-bf37-8ec0e06b726d) ![カーソル追従切り替えの通知．](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/61d2a5e4-8fe0-4dbb-b1d3-2f10083f6cb6) ![グリッド表示の切り替え通知．](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/d48b4f6c-a7f0-4c6c-83e5-454322d5045e)
+  ![拡大率変更通知．](https://github.com/sigma-axis/fantasti/assets/132639613/80176dc8-7a0b-423c-80ff-5f01e68031dc) ![カラーコードのコピーの通知．](https://github.com/sigma-axis/fantasti/assets/132639613/ff33c524-a485-4f19-bf37-8ec0e06b726d) ![カーソル追従切り替えの通知．](https://github.com/sigma-axis/fantasti/assets/132639613/61d2a5e4-8fe0-4dbb-b1d3-2f10083f6cb6) ![グリッド表示の切り替え通知．](https://github.com/sigma-axis/fantasti/assets/132639613/d48b4f6c-a7f0-4c6c-83e5-454322d5045e)
 
 ## ドラッグ操作について
 
@@ -123,7 +123,7 @@
 
 現在マウスカーソルがあるピクセルのカラーコードや座標を表示します．
 
-![色・座標の情報表示](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/d2c57a35-ab0d-438b-8181-4fa3093f2128)
+![色・座標の情報表示](https://github.com/sigma-axis/fantasti/assets/132639613/d2c57a35-ab0d-438b-8181-4fa3093f2128)
 
 [設定](#ドラッグ操作の設定)を変更すればカラーコードの書式を変更したり，表示される座標の原点を画像の左上から中央に変更したりもできます．
 
@@ -144,7 +144,7 @@
 
 ポップアップメニュー (デフォルトだと Ctrl+右クリック，Shift+F10 でも可能) の「色ルーペの設定...」を選択するとダイアログが表示され，操作のカスタマイズなど各種設定ができます．
 
-![「色ルーペの設定」ダイアログ](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/ff963c78-4a0b-4688-b465-a43a3ec8b242)
+![「色ルーペの設定」ダイアログ](https://github.com/sigma-axis/fantasti/assets/132639613/ff963c78-4a0b-4688-b465-a43a3ec8b242)
 
 設定項目の中には説明書きが添えられていることもあるので，そちらもご参照ください．
 
@@ -156,17 +156,17 @@
 
 - ボタンの割り当てや修飾キーの組み合わせが変更できます．
 
-  ![ボタンや修飾キーの設定](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/824d6b28-b281-42cf-80e6-f1f1c227926a)
+  ![ボタンや修飾キーの設定](https://github.com/sigma-axis/fantasti/assets/132639613/824d6b28-b281-42cf-80e6-f1f1c227926a)
 
 - 通常のクリック操作と判別するための条件を，移動距離とボタンを押す時間で指定することができます．
 
-  ![クリック判定の基準](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/f5e146ee-4788-4b99-8ef1-668c2b701943)
+  ![クリック判定の基準](https://github.com/sigma-axis/fantasti/assets/132639613/f5e146ee-4788-4b99-8ef1-668c2b701943)
 
   - 「ピクセル距離」に `-1` を指定するとボタンを押した瞬間からドラッグ判定になります．同じボタンに割り当てた通常のクリックのコマンドがない場合は使いやすくなります．
 
 - マウスホイールによるズーム操作を，選択タブのドラッグ操作中限定の挙動として設定変更できます．ここでの設定は通常のズーム操作の設定とは別枠で，独立に指定できます．
 
-  ![ドラッグ中のホイールによるズーム操作の設定](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/054f24dd-f6a4-45e0-af7e-c883c41da6e8)
+  ![ドラッグ中のホイールによるズーム操作の設定](https://github.com/sigma-axis/fantasti/assets/132639613/054f24dd-f6a4-45e0-af7e-c883c41da6e8)
 
 - その他，各種ドラッグ操作に関する設定項目もあります．
 
@@ -186,7 +186,7 @@
 
   - **フォントの設定**
 
-    ![フォントの設定](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/de423163-8e81-4f53-980e-79b041c975d3)
+    ![フォントの設定](https://github.com/sigma-axis/fantasti/assets/132639613/de423163-8e81-4f53-980e-79b041c975d3)
 
     [色・座標の情報表示](#ドラッグ操作の設定)に使われるフォント名やフォントサイズを指定できます．
     - **太字**，*斜体*，***太字斜体***も指定できます．
@@ -196,7 +196,7 @@
 
     [拡張編集ドラッグ](#拡張編集ドラッグ)で，Shift キーによる方向固定や Alt キーによる拡大率操作でのキー認識を上書き・変更できます．
 
-    ![修飾キーの上書き設定](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/3ac91be4-e9aa-4996-9753-1c931e60ade2)
+    ![修飾キーの上書き設定](https://github.com/sigma-axis/fantasti/assets/132639613/3ac91be4-e9aa-4996-9753-1c931e60ade2)
 
     - そのまま
 
@@ -218,7 +218,7 @@
 
 各マウスボタンのシングルクリック，ダブルクリックに対してコマンドを割り当てることができます．
 
-![クリックコマンドの割り当て](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/8a7f1f0f-1d75-4146-8356-cfa3ff576206)
+![クリックコマンドの割り当て](https://github.com/sigma-axis/fantasti/assets/132639613/8a7f1f0f-1d75-4146-8356-cfa3ff576206)
 
 1.  以下のコマンドを割り当てられます:
 
@@ -250,7 +250,7 @@
 
 クリックコマンドに対しての追加設定ができます．一部の設定は[ポップアップメニュー](#設定メニュー)でのコマンドにも影響します．
 
-![クリックコマンドの動作設定](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/773baafa-b748-40fd-968b-0eb0fb5b406c)
+![クリックコマンドの動作設定](https://github.com/sigma-axis/fantasti/assets/132639613/773baafa-b748-40fd-968b-0eb0fb5b406c)
 
 ### ズーム操作の設定
 
@@ -260,7 +260,7 @@
 
   有効/無効化，ホイールの方向を反転，拡大縮小の中心，ズームの段数（ホイール入力に対する拡大率変化のスピード）を設定できます．
 
-  ![通常のホイールによるズーム操作の設定](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/4f293d02-2e7d-4efb-8192-c3d750788507)
+  ![通常のホイールによるズーム操作の設定](https://github.com/sigma-axis/fantasti/assets/132639613/4f293d02-2e7d-4efb-8192-c3d750788507)
 
   - これはドラッグ操作中のホイールによるズーム操作の設定とは別枠で，独立に指定できます．
 
@@ -268,7 +268,7 @@
 
   拡大率の最大，最小値を設定できます．初期状態だと最小値は `0.10` 倍，最大値は `32` 倍ですが，広げたり使いやすい範囲に制限したりできます．
 
-  ![拡大率の範囲の設定](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/32184ebc-7df5-44df-b34a-7978a78da4d2)
+  ![拡大率の範囲の設定](https://github.com/sigma-axis/fantasti/assets/132639613/32184ebc-7df5-44df-b34a-7978a78da4d2)
 
   - こちらはドラッグ操作中のホイールによるズーム操作にも影響します．
 
@@ -276,13 +276,13 @@
 
 グリッドの表示される最小の拡大率を指定できます．
 
-![グリッドの表示条件の設定](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/e87c4ebe-f0d3-4f08-bd7e-fd8f82b06b32)
+![グリッドの表示条件の設定](https://github.com/sigma-axis/fantasti/assets/132639613/e87c4ebe-f0d3-4f08-bd7e-fd8f82b06b32)
 
 - グリッドには2種類あり，「細いグリッド」「太いグリッド」でそれぞれ設定できます．
 
   | 細いグリッド | 太いグリッド|
   |:---:|:---:|
-  | ![細いグリッド](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/9ad4fbaf-4fb0-4913-b6f4-227ec1e6d7b2) | ![太いグリッド](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/0a106fb3-2729-4cc9-969f-dd8aeaae176f) |
+  | ![細いグリッド](https://github.com/sigma-axis/fantasti/assets/132639613/9ad4fbaf-4fb0-4913-b6f4-227ec1e6d7b2) | ![太いグリッド](https://github.com/sigma-axis/fantasti/assets/132639613/0a106fb3-2729-4cc9-969f-dd8aeaae176f) |
   | 線幅 1ピクセル | 線幅 2ピクセル |
   | 全て同じ罫線 | 5, 10 の倍数ごとに目立つ罫線 |
 
@@ -290,7 +290,7 @@
 
 拡大率が変化したり，クリップボードにテキストをコピーしたときなどに表示される通知メッセージの設定ができます．
 
-![通知メッセージの設定](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/84609f90-4d0d-4481-b603-9f987d1f2a4f)
+![通知メッセージの設定](https://github.com/sigma-axis/fantasti/assets/132639613/84609f90-4d0d-4481-b603-9f987d1f2a4f)
 
 - 拡大率の表示形式は「分数」「小数」「%表示」の3つから選びます．等倍以上と等倍未満の2通りで個別に指定します．
 
@@ -306,7 +306,7 @@
 
 ### 色の設定
 
-![色の設定](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/79db70aa-2ca1-4fed-8fd2-c320b1968380)
+![色の設定](https://github.com/sigma-axis/fantasti/assets/132639613/79db70aa-2ca1-4fed-8fd2-c320b1968380)
 
 色・座標の情報表示や通知メッセージに表示される枠の色や，色ルーペウィンドウの背景の色を設定できます．
 
@@ -316,7 +316,7 @@
 
 Ctrl+右クリック（デフォルト設定の場合）や Shift+F10 で表示されます．
 
-![設定メニュー](https://github.com/sigma-axis/aviutl_color_loupe/assets/132639613/ca96e1a6-c5aa-40ff-aa10-f5146c589869)
+![設定メニュー](https://github.com/sigma-axis/fantasti/assets/132639613/ca96e1a6-c5aa-40ff-aa10-f5146c589869)
 
 以下のコマンドや設定変更が利用できます．
 
